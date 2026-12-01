@@ -2275,5 +2275,33 @@
       false,
       true
     ]
+  },
+  {
+    "customer": "Magix DACH",
+    "actionType": "partner",
+    "name": "Rabattcorner Aktionspush",
+    "partner": "Rabattcorner",
+    "periods": [
+      {
+        "start": "2026-12-01",
+        "end": "2026-12-31"
+      }
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-31",
+    "code": "A10AKTION16",
+    "uplift": "+5% Provisionserhöhung (also 20%)",
+    "notes": "",
+    "checklist": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+    ]
   }
 ]
