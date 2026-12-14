@@ -33,5 +33,13 @@
     "side": "left",
     "color": "#B7FF7A",
     "text": "WARTEN AUF\nAntelope Miete Check\nWarten auf: Kunde Gutscheincodes\nMiete bis 18.11.26 eingegangen, ab Nov nicht mehr im Reporting"
+  },
+  {
+    "id": 1797237852593,
+    "waitingId": "waiting-1797237851839-w7s5ey",
+    "source": "waiting",
+    "side": "left",
+    "color": "#B7FF7A",
+    "text": "WARTEN AUF\nAntelope | Info an Rewardo\nWarten auf: Aktion Januar Info an Rewardo\nWiedervorlage: In 7 Tagen · 21.12.2026"
   }
 ]
