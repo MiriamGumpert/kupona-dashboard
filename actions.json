@@ -2367,5 +2367,315 @@
       true,
       true
     ]
+  },
+  {
+    "customer": "Magix DACH",
+    "actionType": "partner",
+    "name": "Coupons.de - Teaser der Kategorie “Software”",
+    "partner": "Coupons.de",
+    "periods": [
+      {
+        "start": "2027-01-04",
+        "end": "2027-01-17"
+      }
+    ],
+    "start": "2027-01-04",
+    "end": "2027-01-17",
+    "code": "A10AKTION2701",
+    "uplift": "",
+    "notes": "Rabatt: 0.1 | Werbemittel: 330×220 Pixel als jpg ohne Text oder max. 20% Text, mit Logo, kein Gutscheincode oder CTA | Zusatzinformation: Exklusiver Gutschein, CPO25% und SEA-Freigabe",
+    "source": "excel",
+    "quelle": "Affiliate exkl. Aktionen",
+    "excelKey": "Magix DACH|partner|Coupons.de|A10AKTION2701|2027-01-04",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Magix DACH",
+    "actionType": "partner",
+    "name": "Coupons.de - Top Gutschein im Valentinstags-Special",
+    "partner": "Coupons.de",
+    "periods": [
+      {
+        "start": "2027-02-01",
+        "end": "2027-02-14"
+      }
+    ],
+    "start": "2027-02-01",
+    "end": "2027-02-14",
+    "code": "A10AKTION2701",
+    "uplift": "",
+    "notes": "Rabatt: 0.1 | Werbemittel: keine erforderlich | Zusatzinformation: Exklusiver Gutschein, CPO25% und SEA-Freigabe",
+    "source": "excel",
+    "quelle": "Affiliate exkl. Aktionen",
+    "excelKey": "Magix DACH|partner|Coupons.de|A10AKTION2701|2027-02-01",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Magix DACH",
+    "actionType": "partner",
+    "name": "Coupons.de - Top Gutschein in den Oster-Shopping-Weeks",
+    "partner": "Coupons.de",
+    "periods": [
+      {
+        "start": "2027-03-15",
+        "end": "2027-03-28"
+      }
+    ],
+    "start": "2027-03-15",
+    "end": "2027-03-28",
+    "code": "A10AKTION2701",
+    "uplift": "",
+    "notes": "Rabatt: 0.1 | Werbemittel: keine erforderlich | Zusatzinformation: Exklusiver Gutschein, CPO25% und SEA-Freigabe",
+    "source": "excel",
+    "quelle": "Affiliate exkl. Aktionen",
+    "excelKey": "Magix DACH|partner|Coupons.de|A10AKTION2701|2027-03-15",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Magix DACH",
+    "actionType": "partner",
+    "name": "Gutscheinsammler - Mid Size Homepage Banner",
+    "partner": "Gutscheinsammler",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-24"
+      }
+    ],
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "code": "A10AKTION2701",
+    "uplift": "",
+    "notes": "Rabatt: 0.1 | Werbemittel: 275×175 px als jpg ohne Aktionsinfos, ohne Logo, ohne CTA, bitte ohne Gutscheincode | Zusatzinformation: Exklusiver Gutschein, CPO25% und SEA-Freigabe",
+    "source": "excel",
+    "quelle": "Affiliate exkl. Aktionen",
+    "excelKey": "Magix DACH|partner|Gutscheinsammler|A10AKTION2701|2027-01-18",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Magix DACH",
+    "actionType": "partner",
+    "name": "Gutscheinsammler - Mid Size Homepage Banner",
+    "partner": "Gutscheinsammler",
+    "periods": [
+      {
+        "start": "2027-02-15",
+        "end": "2027-02-21"
+      }
+    ],
+    "start": "2027-02-15",
+    "end": "2027-02-21",
+    "code": "A10AKTION2701",
+    "uplift": "",
+    "notes": "Rabatt: 0.1 | Werbemittel: 275×175 px als jpg ohne Aktionsinfos, ohne Logo, ohne CTA, bitte ohne Gutscheincode | Zusatzinformation: Exklusiver Gutschein, CPO25% und SEA-Freigabe",
+    "source": "excel",
+    "quelle": "Affiliate exkl. Aktionen",
+    "excelKey": "Magix DACH|partner|Gutscheinsammler|A10AKTION2701|2027-02-15",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Magix DACH",
+    "actionType": "partner",
+    "name": "Gutscheinsammler - Mid Size Homepage Banner",
+    "partner": "Gutscheinsammler",
+    "periods": [
+      {
+        "start": "2027-03-22",
+        "end": "2027-03-28"
+      }
+    ],
+    "start": "2027-03-22",
+    "end": "2027-03-28",
+    "code": "A10AKTION2701",
+    "uplift": "",
+    "notes": "Rabatt: 0.1 | Werbemittel: 275×175 px als jpg ohne Aktionsinfos, ohne Logo, ohne CTA, bitte ohne Gutscheincode | Zusatzinformation: Exklusiver Gutschein, CPO25% und SEA-Freigabe",
+    "source": "excel",
+    "quelle": "Affiliate exkl. Aktionen",
+    "excelKey": "Magix DACH|partner|Gutscheinsammler|A10AKTION2701|2027-03-22",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Magix DACH",
+    "actionType": "partner",
+    "name": "LLG Media - Aktionspush",
+    "partner": "LLG Media",
+    "periods": [
+      {
+        "start": "2026-12-28",
+        "end": "2027-01-03"
+      }
+    ],
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "code": "A10AKTION11",
+    "uplift": "",
+    "notes": "Rabatt: 0.1 | Werbemittel: keine erforderlich | Zusatzinformation: CPO +5% also  20%",
+    "source": "excel",
+    "quelle": "Affiliate exkl. Aktionen",
+    "excelKey": "Magix DACH|partner|LLG Media|A10AKTION11|2026-12-28",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Magix DACH",
+    "actionType": "customer",
+    "name": "Winter Sale Rabatt - Wintersale + 11% Rabatt",
+    "partner": "",
+    "periods": [
+      {
+        "start": "2026-12-24",
+        "end": "2027-01-03"
+      }
+    ],
+    "start": "2026-12-24",
+    "end": "2027-01-03",
+    "code": "WINTER11",
+    "uplift": "",
+    "notes": "11% Zusätzlicher Rabatt zur Low Season",
+    "source": "excel",
+    "quelle": "allg. Kampagnen",
+    "excelKey": "Magix DACH|customer|Winter Sale Rabatt - Wintersale + 11% Rabatt|WINTER11|2026-12-24",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Magix DACH",
+    "actionType": "customer",
+    "name": "Winter Sale - Bis zu 53% Rabatt und Gratis Add-Ons on Top",
+    "partner": "",
+    "periods": [
+      {
+        "start": "2026-12-08",
+        "end": "2027-01-11"
+      }
+    ],
+    "start": "2026-12-08",
+    "end": "2027-01-11",
+    "code": "",
+    "uplift": "",
+    "notes": "",
+    "source": "excel",
+    "quelle": "allg. Kampagnen",
+    "excelKey": "Magix DACH|customer|Winter Sale - Bis zu 53% Rabatt und Gratis Add-Ons on Top||2026-12-08",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Magix DACH",
+    "actionType": "customer",
+    "name": "Deal of the Month - Bis zu 54% Rabatt für alle Video deluxe und Video Pro X Produkte",
+    "partner": "",
+    "periods": [
+      {
+        "start": "2027-01-12",
+        "end": "2027-02-15"
+      }
+    ],
+    "start": "2027-01-12",
+    "end": "2027-02-15",
+    "code": "",
+    "uplift": "",
+    "notes": "neue Werbemittel vorhanden",
+    "source": "excel",
+    "quelle": "allg. Kampagnen",
+    "excelKey": "Magix DACH|customer|Deal of the Month - Bis zu 54% Rabatt für alle Video deluxe und Video Pro X Produkte||2027-01-12",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
   }
 ]
