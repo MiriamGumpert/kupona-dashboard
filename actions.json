@@ -2636,5 +2636,315 @@
       false,
       false
     ]
+  },
+  {
+    "customer": "Antelope DE",
+    "actionType": "partner",
+    "name": "Coupons.de - Bernstein Paket im “Power Weeks Special”",
+    "partner": "Coupons.de",
+    "periods": [
+      {
+        "start": "2027-01-04",
+        "end": "2027-01-17"
+      }
+    ],
+    "start": "2027-01-04",
+    "end": "2027-01-17",
+    "code": "",
+    "uplift": "",
+    "notes": "Rabatt: 0.15 | Werbemittel: erforderlich: 330×220 Pixel als jpg ohne Text oder max. 20% Text, mit Logo, kein Gutscheincode oder CTA | Zusatzinformation: Exkl. GS, CPO +2%, SEA | Vorschlag Code: COUPPOWER",
+    "source": "excel",
+    "quelle": "Exklusive Aktionen",
+    "excelKey": "Antelope DE|partner|Coupons.de||2027-01-04",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Antelope DE",
+    "actionType": "partner",
+    "name": "Coupons.de - Unterer Newsletter am 03.02.2027",
+    "partner": "Coupons.de",
+    "periods": [
+      {
+        "start": "2027-02-01",
+        "end": "2027-02-07"
+      }
+    ],
+    "start": "2027-02-01",
+    "end": "2027-02-07",
+    "code": "",
+    "uplift": "",
+    "notes": "Rabatt: 0.15 | Werbemittel: erforderlich: 640×350 px als jpg mit Aktionsinfos (ca. 20% Text), dem Logo und CTA Button, bitte ohne Gutscheincode oder Rahmen | Zusatzinformation: Exkl. GS, CPO +2%, SEA | Vorschlag Code: COUPFB",
+    "source": "excel",
+    "quelle": "Exklusive Aktionen",
+    "excelKey": "Antelope DE|partner|Coupons.de||2027-02-01",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Antelope DE",
+    "actionType": "partner",
+    "name": "Coupons.de - Teaser der Kategorie “Freizeit & Sport”",
+    "partner": "Coupons.de",
+    "periods": [
+      {
+        "start": "2027-03-08",
+        "end": "2027-03-14"
+      }
+    ],
+    "start": "2027-03-08",
+    "end": "2027-03-14",
+    "code": "",
+    "uplift": "",
+    "notes": "Werbemittel: erforderlich: 855×273 px als jpg mit Aktionsinfos (max. 20% Text), dem Logo und CTA Button, bitte ohne Gutscheincode | Zusatzinformation: Exkl. GS, CPO +2%, SEA | Vorschlag Code: COUPFREI",
+    "source": "excel",
+    "quelle": "Exklusive Aktionen",
+    "excelKey": "Antelope DE|partner|Coupons.de||2027-03-08",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Antelope DE",
+    "actionType": "partner",
+    "name": "Coupons.de - Top Gutschein in den Oster-Shopping-Weeks",
+    "partner": "Coupons.de",
+    "periods": [
+      {
+        "start": "2027-03-15",
+        "end": "2027-03-28"
+      }
+    ],
+    "start": "2027-03-15",
+    "end": "2027-03-28",
+    "code": "",
+    "uplift": "",
+    "notes": "Werbemittel: keine erforderlich | Zusatzinformation: Exkl. GS, CPO +2%, SEA | Vorschlag Code: COUPOSTERN",
+    "source": "excel",
+    "quelle": "Exklusive Aktionen",
+    "excelKey": "Antelope DE|partner|Coupons.de||2027-03-15",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Antelope DE",
+    "actionType": "partner",
+    "name": "Gutscheinsammler - Mid Size Homepage Banner",
+    "partner": "Gutscheinsammler",
+    "periods": [
+      {
+        "start": "2027-01-18",
+        "end": "2027-01-24"
+      }
+    ],
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "code": "",
+    "uplift": "",
+    "notes": "Rabatt: 0.15 | Werbemittel: erforderlich: 275×175 px als jpg ohne Aktionsinfos, ohne Logo, ohne CTA, bitte ohne Gutscheincode | Zusatzinformation: Exkl. GS, CPO +2%, SEA | Vorschlag Code: GSJAN",
+    "source": "excel",
+    "quelle": "Exklusive Aktionen",
+    "excelKey": "Antelope DE|partner|Gutscheinsammler||2027-01-18",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Antelope DE",
+    "actionType": "partner",
+    "name": "Gutscheinsammler - Mid-Size Banner Homepage",
+    "partner": "Gutscheinsammler",
+    "periods": [
+      {
+        "start": "2027-02-15",
+        "end": "2027-02-21"
+      }
+    ],
+    "start": "2027-02-15",
+    "end": "2027-02-21",
+    "code": "",
+    "uplift": "",
+    "notes": "Rabatt: 0.15 | Werbemittel: erforderlich: 275×175 px als jpg ohne Aktionsinfos, ohne Logo, ohne CTA, bitte ohne Gutscheincode | Zusatzinformation: Exkl. GS, CPO +2%, SEA | Vorschlag Code: GSFEB",
+    "source": "excel",
+    "quelle": "Exklusive Aktionen",
+    "excelKey": "Antelope DE|partner|Gutscheinsammler||2027-02-15",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Antelope DE",
+    "actionType": "partner",
+    "name": "Gutscheinsammler - Newsletter Logo Placement am 04.03.2027",
+    "partner": "Gutscheinsammler",
+    "periods": [
+      {
+        "start": "2027-03-01",
+        "end": "2027-03-07"
+      }
+    ],
+    "start": "2027-03-01",
+    "end": "2027-03-07",
+    "code": "",
+    "uplift": "",
+    "notes": "Werbemittel: keine erforderlich | Zusatzinformation: Exkl. GS, CPO +2%, SEA | Vorschlag Code: GSMAR",
+    "source": "excel",
+    "quelle": "Exklusive Aktionen",
+    "excelKey": "Antelope DE|partner|Gutscheinsammler||2027-03-01",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Antelope DE",
+    "actionType": "partner",
+    "name": "Sparwelt - 1x Sparwelt oder Gutscheine.de Newsletterplatzierung nach Verfügbarkeit\r\n1x Sprwelt Teaser Exclusive Voucher Page\r\n1x Sparwelt Listing Homepage\r\n1x Sparwelt Slider Category Page\r\n1x Gutscheine.de Slider Homepage\r\n1x Ntv widget homepage",
+    "partner": "Sparwelt",
+    "periods": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-21"
+      }
+    ],
+    "start": "2027-01-11",
+    "end": "2027-01-21",
+    "code": "",
+    "uplift": "",
+    "notes": "Werbemittel: keine erforderlich | Zusatzinformation: CPO + 2% + SEA-Freigabe | Vorschlag Code: SPAR10",
+    "source": "excel",
+    "quelle": "Exklusive Aktionen",
+    "excelKey": "Antelope DE|partner|Sparwelt||2027-01-11",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Antelope DE",
+    "actionType": "partner",
+    "name": "Sparwelt - 1x Sparwelt oder Gutscheine.de Newsletterplatzierung nach Verfügbarkeit\r\n1x Sprwelt Teaser Exclusive Voucher Page\r\n1x Sparwelt Listing Homepage\r\n1x Sparwelt Slider Category Page\r\n1x Gutscheine.de Slider Homepage\r\n1x Ntv widget homepage",
+    "partner": "Sparwelt",
+    "periods": [
+      {
+        "start": "2027-02-01",
+        "end": "2027-02-14"
+      }
+    ],
+    "start": "2027-02-01",
+    "end": "2027-02-14",
+    "code": "",
+    "uplift": "",
+    "notes": "Werbemittel: keine erforderlich | Zusatzinformation: CPO + 2% + SEA-Freigabe | Vorschlag Code: SPAR10",
+    "source": "excel",
+    "quelle": "Exklusive Aktionen",
+    "excelKey": "Antelope DE|partner|Sparwelt||2027-02-01",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "customer": "Antelope DE",
+    "actionType": "partner",
+    "name": "Sparwelt - 1x Sparwelt oder Gutscheine.de Newsletterplatzierung nach Verfügbarkeit\r\n1x Sprwelt Teaser Exclusive Voucher Page\r\n1x Sparwelt Listing Homepage\r\n1x Sparwelt Slider Category Page\r\n1x Gutscheine.de Slider Homepage\r\n1x Ntv widget homepage",
+    "partner": "Sparwelt",
+    "periods": [
+      {
+        "start": "2027-03-08",
+        "end": "2027-03-21"
+      }
+    ],
+    "start": "2027-03-08",
+    "end": "2027-03-21",
+    "code": "",
+    "uplift": "",
+    "notes": "Werbemittel: keine erforderlich | Zusatzinformation: CPO + 2% + SEA-Freigabe | Vorschlag Code: SPAR10",
+    "source": "excel",
+    "quelle": "Exklusive Aktionen",
+    "excelKey": "Antelope DE|partner|Sparwelt||2027-03-08",
+    "checklist": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
   }
 ]
